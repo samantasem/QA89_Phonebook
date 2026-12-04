@@ -3,5 +3,6 @@ name = "qa89-phonebook"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "pytest>=9.2.0",
     "selenium>=4.54.0",
 ]
