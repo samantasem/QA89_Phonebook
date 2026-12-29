@@ -25,3 +25,4 @@ class BasePage:
 
     def accept_alert(self):
         self.driver.switch_to.alert.accept()
+
